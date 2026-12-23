@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bihar Physio — Concept Mockup</title>
+<meta name="description" content="Concept mockup homepage for Bihar Physio, Patna. Sample content for illustration.">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#0f2a2e;background:#f2f8f7;line-height:1.6}
+.banner{background:#111827;color:#fde68a;text-align:center;padding:.65rem 1rem;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,#f2f8f7 92%,white);backdrop-filter:blur(10px);border-bottom:1px solid #d7e8e4}
+.nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem}
+.logo{font-size:1.35rem;font-weight:900;letter-spacing:-.03em}.logo em{color:#0e7c86;font-style:normal}
+.nav nav{display:flex;gap:1.4rem}.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;background:#0e7c86;color:#fff!important;padding:.8rem 1.35rem;border-radius:999px;font-weight:800;box-shadow:0 10px 25px color-mix(in srgb,#0e7c86 35%,transparent)}
+.btn.alt{background:transparent;color:#0f2a2e!important;border:2px solid #0f2a2e;box-shadow:none}
+.btn.wa{background:#16a34a}
+.hero{max-width:1180px;margin:auto;padding:4.5rem 1.25rem 3.5rem;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#0e7c86}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:.98;letter-spacing:-.045em;margin:.8rem 0 1.2rem}
+h1 em{color:#0e7c86;font-style:normal}
+.lead{font-size:1.15rem;color:#52706f;max-width:36rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-card{background:linear-gradient(150deg,#0e7c86,#134e4a 70%);color:#fff;border-radius:28px;padding:2.2rem;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.hero-card:before{content:"✚";position:absolute;top:-2rem;right:1rem;font-size:11rem;font-weight:900;opacity:.16;line-height:1}
+.hero-card h2{font-size:2rem;line-height:1.1;position:relative}.hero-card p{opacity:.9;position:relative;margin-top:.6rem}
+.pill{align-self:flex-start;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem;position:relative}
+.stats{max-width:1180px;margin:0 auto;padding:0 1.25rem 3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid #d7e8e4;border-radius:18px;padding:1.3rem}.stat strong{display:block;font-size:1.7rem;letter-spacing:-.03em;color:#0e7c86}.stat span{color:#52706f;font-size:.92rem}
+section{max-width:1180px;margin:auto;padding:3.5rem 1.25rem}
+.sec-head{max-width:42rem;margin-bottom:2rem}h2.sec{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.05;margin:.5rem 0}.sec-head p{color:#52706f}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{background:#fff;border:1px solid #d7e8e4;border-radius:20px;padding:1.6rem;position:relative;transition:.25s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.09)}
+.icon{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,#0e7c86 13%,white);display:grid;place-items:center;font-size:1.5rem;margin-bottom:1rem}
+.card h3{margin-bottom:.45rem}.card p{color:#52706f;font-size:.96rem}
+.sample{display:inline-block;margin-top:1rem;font-size:.7rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#0e7c86;border:1px dashed #0e7c86;padding:.2rem .55rem;border-radius:999px}
+.price{font-weight:800;margin-top:.5rem}.mini{display:block;margin-top:.8rem;color:#0e7c86;font-weight:800;text-decoration:none}
+.band{background:#0f2a2e;color:#fff;border-radius:28px;padding:2.6rem}.band p{opacity:.82}.band h2{font-size:clamp(1.8rem,3.5vw,2.6rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:.8rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid #d7e8e4;border-radius:20px;padding:1.6rem}.step span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#0e7c86;color:#fff;font-weight:900;margin-bottom:1rem}.step p{color:#52706f}
+.enquire{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+form{background:#fff;border:1px solid #d7e8e4;border-radius:22px;padding:1.8rem;display:grid;gap:1rem}
+label{font-weight:700;font-size:.92rem}input,select,textarea{width:100%;margin-top:.35rem;padding:.85rem 1rem;border:1.5px solid #d7e8e4;border-radius:12px;font:inherit;background:#fff}
+button{border:0;cursor:pointer;font:inherit} .note{font-size:.85rem;color:#52706f}
+#msg{display:none;background:#dcfce7;border:1px solid #86efac;padding:1rem;border-radius:12px;font-weight:700}
+footer{background:#111827;color:#d1d5db;padding:2.5rem 1.25rem;text-align:center}footer strong{color:#fff}
+.float{position:fixed;right:1rem;bottom:1rem;z-index:20}
+@media(max-width:820px){.hero,.enquire{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.nav nav a:not(.btn){display:none}.hero{padding-top:2.5rem}}
+</style></head><body>
+<div class="banner">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<header><div class="nav"><a class="logo" href="#top">Bihar<em>Physio</em></a><nav><a href="#services">Conditions treated</a><a href="#why">Why us</a><a href="#visit">Visit</a><a class="btn" href="#enquire">Book a visit</a></nav></div></header>
+<main id="top">
+<div class="hero"><div><p class="eyebrow">Physiotherapy · Ashiana Nagar, Patna</p><h1>Move better.<br><em>Recover with guidance.</em></h1><p class="lead">Bihar Physio — Dr. Kishan Kumar Singh Physiotherapy — supports recovery from orthopaedic conditions with assessed, exercise-led physiotherapy in Jagdeo Path, Ashiana Nagar.</p>
+<div class="actions"><a class="btn wa" href="#enquire">💬 WhatsApp book a visit (concept)</a><a class="btn alt" href="#services">Explore conditions treated</a></div>
+<p class="note" style="margin-top:1rem">📍 Jagdeo Path, Ashiana Nagar, Patna</p></div>
+<div class="hero-card"><span class="pill">★ 5.0 · 431 ratings on Justdial</span><h2>Assess first. Then a plan built around you.</h2><p>Every recovery is different — treatment starts with understanding your pain, movement and goals. No cure guarantees; honest, guided rehabilitation.</p></div></div>
+<div class="stats"><div class="stat"><strong>5.0 ★</strong><span>431 ratings on Justdial</span></div><div class="stat"><strong>Ortho focus</strong><span>Physiotherapy for orthopaedic conditions</span></div><div class="stat"><strong>Ashiana Nagar</strong><span>Jagdeo Path, Patna</span></div></div>
+<section id="services"><div class="sec-head"><p class="eyebrow">Conditions treated</p><h2 class="sec">Conditions we commonly help with</h2><p>A sample list of areas physiotherapy may support, subject to assessment. All listings below are sample content for illustration — confirm current services and prices directly with the business.</p></div>
+<div class="grid"><article class="card"><div class="icon">🦴</div><h3>Back pain</h3><p>Assessment, manual therapy concepts and graded exercise for persistent or recurring back pain.</p><span class="sample">Sample</span><div class=price>Sample session ₹600</div><a class="mini" href="#enquire">Ask about this →</a></article><article class="card"><div class="icon">🧍</div><h3>Neck & shoulder pain</h3><p>Posture, mobility and strengthening work for desk-related and everyday neck pain.</p><span class="sample">Sample</span><div class=price>Sample session ₹600</div><a class="mini" href="#enquire">Ask about this →</a></article><article class="card"><div class="icon">⚡</div><h3>Sciatica</h3><p>Guided movement and nerve-friendly exercise progressions, reviewed as symptoms change.</p><span class="sample">Sample</span><div class=price>Sample session ₹700</div><a class="mini" href="#enquire">Ask about this →</a></article><article class="card"><div class="icon">🏃</div><h3>Sports injury</h3><p>Return-to-activity rehab for sprains, strains and overuse injuries.</p><span class="sample">Sample</span><div class=price>Sample session ₹800</div><a class="mini" href="#enquire">Ask about this →</a></article><article class="card"><div class="icon">🩹</div><h3>Post-surgery rehab</h3><p>Structured rehabilitation after orthopaedic surgery, paced to your surgeon's guidance.</p><span class="sample">Sample</span><div class=price>Sample plan on enquiry</div><a class="mini" href="#enquire">Ask about this →</a></article><article class="card"><div class="icon">🦵</div><h3>Knee & joint pain</h3><p>Strength and mobility programmes for arthritic and post-injury joint pain.</p><span class="sample">Sample</span><div class=price>Sample session ₹600</div><a class="mini" href="#enquire">Ask about this →</a></article></div></section>
+
+<section id="why"><div class="band"><p class="eyebrow" style="color:#fde68a">Why Bihar Physio</p><h2>Rated 5.0 by 431 patients on Justdial.</h2><p>That rating reflects patients who chose Bihar Physio for orthopaedic physiotherapy in Ashiana Nagar. On the official website, this section would carry verified patient stories, clinic photos and the doctor's credentials.</p></div></section>
+<section><div class="sec-head"><p class="eyebrow">How it works</p><h2 class="sec">Simple, from enquiry to visit</h2></div><div class="steps"><div class="step"><span>1</span><h3>Enquire</h3><p>Message on WhatsApp or send the form with your concern.</p></div><div class="step"><span>2</span><h3>Assessment</h3><p>A first visit to understand your condition and movement.</p></div><div class="step"><span>3</span><h3>Your plan</h3><p>A sample treatment plan with exercises to do at home.</p></div><div class="step"><span>4</span><h3>Review</h3><p>Progress checked and the plan adjusted as you recover.</p></div></div></section>
+<section id="enquire" class="enquire"><div><p class="eyebrow">Book a visit — concept</p><h2 class="sec">Book your first assessment</h2><p style="color:#52706f">Tell us where it hurts and since when. On the official website this form — and the WhatsApp button — would connect straight to the clinic.</p>
+<p style="margin-top:1.2rem"><strong id="visit">Visit us</strong><br>Jagdeo Path, Ashiana Nagar, Patna<br><span class="note">Opening hours, phone and WhatsApp number to be added on the official website.</span></p>
+<div class="actions"><a class="btn wa" href="#enquire">💬 Chat on WhatsApp (concept button)</a></div></div>
+<form onsubmit="event.preventDefault();document.getElementById('msg').style.display='block'">
+<p class="note"><strong>Concept form — non-functional.</strong> This mockup does not send or store anything.</p>
+<label>Your name<input required placeholder="e.g. Priya Sharma"></label>
+<label>Phone / WhatsApp<input placeholder="Your number"></label>
+<label>I'm interested in<select><option>Back pain</option><option>Neck & shoulder pain</option><option>Sciatica</option><option>Sports injury</option><option>Post-surgery rehab</option><option>Knee & joint pain</option><option>Something else</option></select></label>
+<label>Message<textarea rows="3" placeholder="e.g. Lower back pain for 3 weeks…"></textarea></label>
+<button class="btn" type="submit">Send enquiry (concept)</button>
+<div id="msg">Thanks! On the official website, this would reach Bihar Physio instantly. (Concept only — nothing was sent.)</div>
+</form></section>
+</main>
+<a class="btn wa float" href="#enquire">💬 WhatsApp (concept)</a>
+<footer><p><strong>Bihar Physio</strong> · Jagdeo Path, Ashiana Nagar, Patna</p><p style="margin-top:.8rem">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p></footer>
+</body></html>
